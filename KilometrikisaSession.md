@@ -32,7 +32,7 @@
 
 #### Defined in
 
-[index.ts:46](https://github.com/Tumetsu/kilometrikisa-client/blob/9734559/src/index.ts#L46)
+[index.ts:46](https://github.com/Tumetsu/kilometrikisa-client/blob/0b99b02/src/index.ts#L46)
 
 ## Accessors
 
@@ -48,7 +48,7 @@ Valid session credentials for later use or persisting to database.
 
 #### Defined in
 
-[index.ts:99](https://github.com/Tumetsu/kilometrikisa-client/blob/9734559/src/index.ts#L99)
+[index.ts:99](https://github.com/Tumetsu/kilometrikisa-client/blob/0b99b02/src/index.ts#L99)
 
 ## Methods
 
@@ -71,7 +71,7 @@ Fetch statistics of team members belonging to some kilometrikisa team.
 
 #### Defined in
 
-[index.ts:53](https://github.com/Tumetsu/kilometrikisa-client/blob/9734559/src/index.ts#L53)
+[index.ts:53](https://github.com/Tumetsu/kilometrikisa-client/blob/0b99b02/src/index.ts#L53)
 
 ___
 
@@ -97,7 +97,7 @@ TODO: Investigate this issue again when the next contest starts.
 
 #### Defined in
 
-[index.ts:66](https://github.com/Tumetsu/kilometrikisa-client/blob/9734559/src/index.ts#L66)
+[index.ts:66](https://github.com/Tumetsu/kilometrikisa-client/blob/0b99b02/src/index.ts#L66)
 
 ___
 
@@ -113,7 +113,7 @@ Check if the given token and session id are still valid.
 
 #### Defined in
 
-[index.ts:84](https://github.com/Tumetsu/kilometrikisa-client/blob/9734559/src/index.ts#L84)
+[index.ts:84](https://github.com/Tumetsu/kilometrikisa-client/blob/0b99b02/src/index.ts#L84)
 
 ___
 
@@ -130,7 +130,7 @@ require new login with username and password.
 
 #### Defined in
 
-[index.ts:92](https://github.com/Tumetsu/kilometrikisa-client/blob/9734559/src/index.ts#L92)
+[index.ts:92](https://github.com/Tumetsu/kilometrikisa-client/blob/0b99b02/src/index.ts#L92)
 
 ___
 
@@ -154,4 +154,4 @@ Update distance of a single date to the Kilometrikisa.
 
 #### Defined in
 
-[index.ts:77](https://github.com/Tumetsu/kilometrikisa-client/blob/9734559/src/index.ts#L77)
+[index.ts:77](https://github.com/Tumetsu/kilometrikisa-client/blob/0b99b02/src/index.ts#L77)
