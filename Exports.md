@@ -49,7 +49,7 @@ Scrape `Contest` data from given contest page.
 
 #### Defined in
 
-[contest/contest.ts:42](https://github.com/Tumetsu/kilometrikisa-client/blob/b5283ec/src/contest/contest.ts#L42)
+[contest/contest.ts:40](https://github.com/Tumetsu/kilometrikisa-client/blob/9734559/src/contest/contest.ts#L40)
 
 ___
 
@@ -71,7 +71,7 @@ An utility to fetch `Contest` with just contest page's slug.
 
 #### Defined in
 
-[contest/contest.ts:33](https://github.com/Tumetsu/kilometrikisa-client/blob/b5283ec/src/contest/contest.ts#L33)
+[contest/contest.ts:31](https://github.com/Tumetsu/kilometrikisa-client/blob/9734559/src/contest/contest.ts#L31)
 
 ___
 
@@ -87,7 +87,7 @@ Fetch latest `Contest` in Kilometrikisa.
 
 #### Defined in
 
-[contest/contest.ts:65](https://github.com/Tumetsu/kilometrikisa-client/blob/b5283ec/src/contest/contest.ts#L65)
+[contest/contest.ts:63](https://github.com/Tumetsu/kilometrikisa-client/blob/9734559/src/contest/contest.ts#L63)
 
 ___
 
@@ -111,7 +111,7 @@ electric bikes.
 
 #### Defined in
 
-[statistics/statistics.ts:18](https://github.com/Tumetsu/kilometrikisa-client/blob/b5283ec/src/statistics/statistics.ts#L18)
+[statistics/statistics.ts:16](https://github.com/Tumetsu/kilometrikisa-client/blob/9734559/src/statistics/statistics.ts#L16)
 
 ___
 
@@ -138,4 +138,4 @@ Kilometrikisa login flow as long as your session credentials are still valid.
 
 #### Defined in
 
-[index.ts:28](https://github.com/Tumetsu/kilometrikisa-client/blob/b5283ec/src/index.ts#L28)
+[index.ts:28](https://github.com/Tumetsu/kilometrikisa-client/blob/9734559/src/index.ts#L28)

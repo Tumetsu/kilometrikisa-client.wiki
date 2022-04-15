@@ -15,6 +15,7 @@
 - [getTeamMemberStatistics](../wiki/KilometrikisaSession#getteammemberstatistics-1)
 - [getUserContestLogEntries](../wiki/KilometrikisaSession#getusercontestlogentries-1)
 - [isSessionValid](../wiki/KilometrikisaSession#issessionvalid-1)
+- [logout](../wiki/KilometrikisaSession#logout-1)
 - [updateContestLog](../wiki/KilometrikisaSession#updatecontestlog-1)
 
 ## Constructors
@@ -31,7 +32,7 @@
 
 #### Defined in
 
-[index.ts:46](https://github.com/Tumetsu/kilometrikisa-client/blob/b5283ec/src/index.ts#L46)
+[index.ts:46](https://github.com/Tumetsu/kilometrikisa-client/blob/9734559/src/index.ts#L46)
 
 ## Accessors
 
@@ -47,7 +48,7 @@ Valid session credentials for later use or persisting to database.
 
 #### Defined in
 
-[index.ts:91](https://github.com/Tumetsu/kilometrikisa-client/blob/b5283ec/src/index.ts#L91)
+[index.ts:99](https://github.com/Tumetsu/kilometrikisa-client/blob/9734559/src/index.ts#L99)
 
 ## Methods
 
@@ -70,7 +71,7 @@ Fetch statistics of team members belonging to some kilometrikisa team.
 
 #### Defined in
 
-[index.ts:53](https://github.com/Tumetsu/kilometrikisa-client/blob/b5283ec/src/index.ts#L53)
+[index.ts:53](https://github.com/Tumetsu/kilometrikisa-client/blob/9734559/src/index.ts#L53)
 
 ___
 
@@ -96,7 +97,7 @@ TODO: Investigate this issue again when the next contest starts.
 
 #### Defined in
 
-[index.ts:66](https://github.com/Tumetsu/kilometrikisa-client/blob/b5283ec/src/index.ts#L66)
+[index.ts:66](https://github.com/Tumetsu/kilometrikisa-client/blob/9734559/src/index.ts#L66)
 
 ___
 
@@ -112,7 +113,24 @@ Check if the given token and session id are still valid.
 
 #### Defined in
 
-[index.ts:84](https://github.com/Tumetsu/kilometrikisa-client/blob/b5283ec/src/index.ts#L84)
+[index.ts:84](https://github.com/Tumetsu/kilometrikisa-client/blob/9734559/src/index.ts#L84)
+
+___
+
+### logout
+
+▸ **logout**(): `Promise`<`void`\>
+
+Log out of the Kilometrikisa. Ends session and invalidates the `SessionCredential`. Further requests
+require new login with username and password.
+
+#### Returns
+
+`Promise`<`void`\>
+
+#### Defined in
+
+[index.ts:92](https://github.com/Tumetsu/kilometrikisa-client/blob/9734559/src/index.ts#L92)
 
 ___
 
@@ -136,4 +154,4 @@ Update distance of a single date to the Kilometrikisa.
 
 #### Defined in
 
-[index.ts:77](https://github.com/Tumetsu/kilometrikisa-client/blob/b5283ec/src/index.ts#L77)
+[index.ts:77](https://github.com/Tumetsu/kilometrikisa-client/blob/9734559/src/index.ts#L77)
