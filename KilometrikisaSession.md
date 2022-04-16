@@ -20,6 +20,7 @@ Kilometrikisa site.
 - [isSessionValid](../wiki/KilometrikisaSession#issessionvalid-1)
 - [logout](../wiki/KilometrikisaSession#logout-1)
 - [updateContestLog](../wiki/KilometrikisaSession#updatecontestlog-1)
+- [updateMinuteContestLog](../wiki/KilometrikisaSession#updateminutecontestlog-1)
 
 ## Constructors
 
@@ -35,7 +36,7 @@ Kilometrikisa site.
 
 #### Defined in
 
-[KilometrikisaSession.ts:10](https://github.com/Tumetsu/kilometrikisa-client/blob/d92c888/src/KilometrikisaSession.ts#L10)
+[KilometrikisaSession.ts:14](https://github.com/Tumetsu/kilometrikisa-client/blob/df584c6/src/KilometrikisaSession.ts#L14)
 
 ## Accessors
 
@@ -51,7 +52,7 @@ Valid session credentials for later use or persisting to database.
 
 #### Defined in
 
-[KilometrikisaSession.ts:63](https://github.com/Tumetsu/kilometrikisa-client/blob/d92c888/src/KilometrikisaSession.ts#L63)
+[KilometrikisaSession.ts:87](https://github.com/Tumetsu/kilometrikisa-client/blob/df584c6/src/KilometrikisaSession.ts#L87)
 
 ## Methods
 
@@ -74,7 +75,7 @@ Fetch statistics of team members belonging to some kilometrikisa team.
 
 #### Defined in
 
-[KilometrikisaSession.ts:17](https://github.com/Tumetsu/kilometrikisa-client/blob/d92c888/src/KilometrikisaSession.ts#L17)
+[KilometrikisaSession.ts:21](https://github.com/Tumetsu/kilometrikisa-client/blob/df584c6/src/KilometrikisaSession.ts#L21)
 
 ___
 
@@ -100,7 +101,7 @@ TODO: Investigate this issue again when the next contest starts.
 
 #### Defined in
 
-[KilometrikisaSession.ts:30](https://github.com/Tumetsu/kilometrikisa-client/blob/d92c888/src/KilometrikisaSession.ts#L30)
+[KilometrikisaSession.ts:34](https://github.com/Tumetsu/kilometrikisa-client/blob/df584c6/src/KilometrikisaSession.ts#L34)
 
 ___
 
@@ -116,7 +117,7 @@ Check if the given token and session id are still valid.
 
 #### Defined in
 
-[KilometrikisaSession.ts:48](https://github.com/Tumetsu/kilometrikisa-client/blob/d92c888/src/KilometrikisaSession.ts#L48)
+[KilometrikisaSession.ts:72](https://github.com/Tumetsu/kilometrikisa-client/blob/df584c6/src/KilometrikisaSession.ts#L72)
 
 ___
 
@@ -133,23 +134,24 @@ require new login with username and password.
 
 #### Defined in
 
-[KilometrikisaSession.ts:56](https://github.com/Tumetsu/kilometrikisa-client/blob/d92c888/src/KilometrikisaSession.ts#L56)
+[KilometrikisaSession.ts:80](https://github.com/Tumetsu/kilometrikisa-client/blob/df584c6/src/KilometrikisaSession.ts#L80)
 
 ___
 
 ### updateContestLog
 
-▸ **updateContestLog**(`contestId`, `date`, `distance`): `Promise`<`void`\>
+▸ **updateContestLog**(`contestId`, `date`, `distance`, `isEbike?`): `Promise`<`void`\>
 
 Update distance of a single date to the Kilometrikisa.
 
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `contestId` | `number` | ContestId of the contest the entry belongs to. |
-| `date` | `string` | Date in form of YYYY-MM-DD. |
-| `distance` | `number` | Distance in kilometers. |
+| Name | Type | Default value | Description |
+| :------ | :------ | :------ | :------ |
+| `contestId` | `number` | `undefined` | ContestId of the contest the entry belongs to. |
+| `date` | `string` | `undefined` | Date in form of YYYY-MM-DD. |
+| `distance` | `number` | `undefined` | Distance in kilometers. |
+| `isEbike` | `boolean` | `false` | Should the log be flagged as ebike |
 
 #### Returns
 
@@ -157,4 +159,30 @@ Update distance of a single date to the Kilometrikisa.
 
 #### Defined in
 
-[KilometrikisaSession.ts:41](https://github.com/Tumetsu/kilometrikisa-client/blob/d92c888/src/KilometrikisaSession.ts#L41)
+[KilometrikisaSession.ts:46](https://github.com/Tumetsu/kilometrikisa-client/blob/df584c6/src/KilometrikisaSession.ts#L46)
+
+___
+
+### updateMinuteContestLog
+
+▸ **updateMinuteContestLog**(`contestId`, `date`, `hours`, `minutes`, `isEbike?`): `Promise`<`void`\>
+
+Update minutes and hours of a single date to the Kilometrikisa.
+
+#### Parameters
+
+| Name | Type | Default value | Description |
+| :------ | :------ | :------ | :------ |
+| `contestId` | `number` | `undefined` | ContestId of the contest the entry belongs to. |
+| `date` | `string` | `undefined` | Date in form of YYYY-MM-DD. |
+| `hours` | `number` | `undefined` | Hours spent riding at specified date |
+| `minutes` | `number` | `undefined` | Minutes spent riding at specified date |
+| `isEbike` | `boolean` | `false` | Should the log be flagged as ebike |
+
+#### Returns
+
+`Promise`<`void`\>
+
+#### Defined in
+
+[KilometrikisaSession.ts:59](https://github.com/Tumetsu/kilometrikisa-client/blob/df584c6/src/KilometrikisaSession.ts#L59)
