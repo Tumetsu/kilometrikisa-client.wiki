@@ -31,11 +31,11 @@ import { getTeamStatistics, kilometrikisaSession } from 'kilometrikisa-client';
 // Log in to get session
 const session = await kilometrikisaSession({username: 'username', password: 'password'});
 
-// Fetch member statistics of your team
-const memberData = await session.getTeamMemberStatistics('team-slug', 'contest-slug');
-
 // Fetch latest contest
 const contest = await getLatestContest();
+
+// Fetch member statistics of your team
+const memberData = await session.getTeamMemberStatistics('team-slug', contest.slug);
 
 // Update user's contest log for latest contest
 await client.updateContestLog(contest.contestId, '2022-05-01', 10);
@@ -63,6 +63,12 @@ cp .env.template .env
 npm run test:production
 ```
 
+## How to release
+
+1. Bump up the package version with `npm version major|minor|patch` and push the commit to main
+2. Create Github release
+3. Let Github Actions to deploy the release automatically to the NPM.
+
 ## Contributing
 
 - Please open an issue about the bug, feature request etc. first to open a discussion
@@ -75,10 +81,7 @@ npm run test:production
 
 ### Pull requests and commits
 
-The pull requests should conform the following guidelines if possible:
+If possible pull requests should conform the following guidelines:
 
 - Use rebase work flow. Do not merge `main` branch to your feature branch. Use `git rebase main` instead
 - Commit names should be descriptive and in imperative format. E.g. "Add support for X"
-- Before merge clean possible fixup commits by squashing
-
-However, if any of those rules seem confusing, don't let that stop you from contributing and opening a PR!

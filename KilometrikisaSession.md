@@ -1,5 +1,8 @@
 # Class: KilometrikisaSession
 
+A class which offers API for all requests which require authentication to the
+Kilometrikisa site.
+
 ## Table of contents
 
 ### Constructors
@@ -22,17 +25,17 @@
 
 ### constructor
 
-• **new KilometrikisaSession**(`_credentials`)
+• **new KilometrikisaSession**(`credentials`)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `_credentials` | [`SessionCredentials`](../wiki/SessionCredentials) |
+| `credentials` | [`SessionCredentials`](../wiki/SessionCredentials) |
 
 #### Defined in
 
-[index.ts:46](https://github.com/Tumetsu/kilometrikisa-client/blob/0b99b02/src/index.ts#L46)
+[KilometrikisaSession.ts:10](https://github.com/Tumetsu/kilometrikisa-client/blob/d92c888/src/KilometrikisaSession.ts#L10)
 
 ## Accessors
 
@@ -48,7 +51,7 @@ Valid session credentials for later use or persisting to database.
 
 #### Defined in
 
-[index.ts:99](https://github.com/Tumetsu/kilometrikisa-client/blob/0b99b02/src/index.ts#L99)
+[KilometrikisaSession.ts:63](https://github.com/Tumetsu/kilometrikisa-client/blob/d92c888/src/KilometrikisaSession.ts#L63)
 
 ## Methods
 
@@ -71,7 +74,7 @@ Fetch statistics of team members belonging to some kilometrikisa team.
 
 #### Defined in
 
-[index.ts:53](https://github.com/Tumetsu/kilometrikisa-client/blob/0b99b02/src/index.ts#L53)
+[KilometrikisaSession.ts:17](https://github.com/Tumetsu/kilometrikisa-client/blob/d92c888/src/KilometrikisaSession.ts#L17)
 
 ___
 
@@ -97,7 +100,7 @@ TODO: Investigate this issue again when the next contest starts.
 
 #### Defined in
 
-[index.ts:66](https://github.com/Tumetsu/kilometrikisa-client/blob/0b99b02/src/index.ts#L66)
+[KilometrikisaSession.ts:30](https://github.com/Tumetsu/kilometrikisa-client/blob/d92c888/src/KilometrikisaSession.ts#L30)
 
 ___
 
@@ -113,7 +116,7 @@ Check if the given token and session id are still valid.
 
 #### Defined in
 
-[index.ts:84](https://github.com/Tumetsu/kilometrikisa-client/blob/0b99b02/src/index.ts#L84)
+[KilometrikisaSession.ts:48](https://github.com/Tumetsu/kilometrikisa-client/blob/d92c888/src/KilometrikisaSession.ts#L48)
 
 ___
 
@@ -130,7 +133,7 @@ require new login with username and password.
 
 #### Defined in
 
-[index.ts:92](https://github.com/Tumetsu/kilometrikisa-client/blob/0b99b02/src/index.ts#L92)
+[KilometrikisaSession.ts:56](https://github.com/Tumetsu/kilometrikisa-client/blob/d92c888/src/KilometrikisaSession.ts#L56)
 
 ___
 
@@ -154,4 +157,4 @@ Update distance of a single date to the Kilometrikisa.
 
 #### Defined in
 
-[index.ts:77](https://github.com/Tumetsu/kilometrikisa-client/blob/0b99b02/src/index.ts#L77)
+[KilometrikisaSession.ts:41](https://github.com/Tumetsu/kilometrikisa-client/blob/d92c888/src/KilometrikisaSession.ts#L41)

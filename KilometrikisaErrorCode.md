@@ -22,7 +22,7 @@ Error codes thrown by the client in different error cases.
 
 #### Defined in
 
-[utils/error-handling.ts:20](https://github.com/Tumetsu/kilometrikisa-client/blob/0b99b02/src/utils/error-handling.ts#L20)
+[utils/error-handling.ts:20](https://github.com/Tumetsu/kilometrikisa-client/blob/d92c888/src/utils/error-handling.ts#L20)
 
 ___
 
@@ -32,7 +32,7 @@ ___
 
 #### Defined in
 
-[utils/error-handling.ts:17](https://github.com/Tumetsu/kilometrikisa-client/blob/0b99b02/src/utils/error-handling.ts#L17)
+[utils/error-handling.ts:17](https://github.com/Tumetsu/kilometrikisa-client/blob/d92c888/src/utils/error-handling.ts#L17)
 
 ___
 
@@ -42,7 +42,7 @@ ___
 
 #### Defined in
 
-[utils/error-handling.ts:18](https://github.com/Tumetsu/kilometrikisa-client/blob/0b99b02/src/utils/error-handling.ts#L18)
+[utils/error-handling.ts:18](https://github.com/Tumetsu/kilometrikisa-client/blob/d92c888/src/utils/error-handling.ts#L18)
 
 ___
 
@@ -52,7 +52,7 @@ ___
 
 #### Defined in
 
-[utils/error-handling.ts:19](https://github.com/Tumetsu/kilometrikisa-client/blob/0b99b02/src/utils/error-handling.ts#L19)
+[utils/error-handling.ts:19](https://github.com/Tumetsu/kilometrikisa-client/blob/d92c888/src/utils/error-handling.ts#L19)
 
 ___
 
@@ -62,7 +62,7 @@ ___
 
 #### Defined in
 
-[utils/error-handling.ts:14](https://github.com/Tumetsu/kilometrikisa-client/blob/0b99b02/src/utils/error-handling.ts#L14)
+[utils/error-handling.ts:14](https://github.com/Tumetsu/kilometrikisa-client/blob/d92c888/src/utils/error-handling.ts#L14)
 
 ___
 
@@ -72,7 +72,7 @@ ___
 
 #### Defined in
 
-[utils/error-handling.ts:16](https://github.com/Tumetsu/kilometrikisa-client/blob/0b99b02/src/utils/error-handling.ts#L16)
+[utils/error-handling.ts:16](https://github.com/Tumetsu/kilometrikisa-client/blob/d92c888/src/utils/error-handling.ts#L16)
 
 ___
 
@@ -82,4 +82,4 @@ ___
 
 #### Defined in
 
-[utils/error-handling.ts:15](https://github.com/Tumetsu/kilometrikisa-client/blob/0b99b02/src/utils/error-handling.ts#L15)
+[utils/error-handling.ts:15](https://github.com/Tumetsu/kilometrikisa-client/blob/d92c888/src/utils/error-handling.ts#L15)
