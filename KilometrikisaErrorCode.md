@@ -11,6 +11,7 @@ Error codes thrown by the client in different error cases.
 - [COULD\_NOT\_UPDATE\_COMPETITION\_LOG](../wiki/KilometrikisaErrorCode#could_not_update_competition_log-1)
 - [EXPIRED\_SESSION](../wiki/KilometrikisaErrorCode#expired_session-1)
 - [LOGIN\_FAILED](../wiki/KilometrikisaErrorCode#login_failed-1)
+- [TEAMS\_NOT\_FOUND](../wiki/KilometrikisaErrorCode#teams_not_found-1)
 - [TEAM\_STATISTICS\_NOT\_FOUND](../wiki/KilometrikisaErrorCode#team_statistics_not_found-1)
 - [USER\_CONTEST\_LOG\_NOT\_FOUND](../wiki/KilometrikisaErrorCode#user_contest_log_not_found-1)
 
@@ -22,7 +23,7 @@ Error codes thrown by the client in different error cases.
 
 #### Defined in
 
-[utils/error-handling.ts:20](https://github.com/Tumetsu/kilometrikisa-client/blob/df584c6/src/utils/error-handling.ts#L20)
+[utils/error-handling.ts:20](https://github.com/Tumetsu/kilometrikisa-client/blob/cca1612/src/utils/error-handling.ts#L20)
 
 ___
 
@@ -32,7 +33,7 @@ ___
 
 #### Defined in
 
-[utils/error-handling.ts:17](https://github.com/Tumetsu/kilometrikisa-client/blob/df584c6/src/utils/error-handling.ts#L17)
+[utils/error-handling.ts:17](https://github.com/Tumetsu/kilometrikisa-client/blob/cca1612/src/utils/error-handling.ts#L17)
 
 ___
 
@@ -42,7 +43,7 @@ ___
 
 #### Defined in
 
-[utils/error-handling.ts:18](https://github.com/Tumetsu/kilometrikisa-client/blob/df584c6/src/utils/error-handling.ts#L18)
+[utils/error-handling.ts:18](https://github.com/Tumetsu/kilometrikisa-client/blob/cca1612/src/utils/error-handling.ts#L18)
 
 ___
 
@@ -52,7 +53,7 @@ ___
 
 #### Defined in
 
-[utils/error-handling.ts:19](https://github.com/Tumetsu/kilometrikisa-client/blob/df584c6/src/utils/error-handling.ts#L19)
+[utils/error-handling.ts:19](https://github.com/Tumetsu/kilometrikisa-client/blob/cca1612/src/utils/error-handling.ts#L19)
 
 ___
 
@@ -62,7 +63,17 @@ ___
 
 #### Defined in
 
-[utils/error-handling.ts:14](https://github.com/Tumetsu/kilometrikisa-client/blob/df584c6/src/utils/error-handling.ts#L14)
+[utils/error-handling.ts:14](https://github.com/Tumetsu/kilometrikisa-client/blob/cca1612/src/utils/error-handling.ts#L14)
+
+___
+
+### TEAMS\_NOT\_FOUND
+
+• **TEAMS\_NOT\_FOUND** = `8`
+
+#### Defined in
+
+[utils/error-handling.ts:21](https://github.com/Tumetsu/kilometrikisa-client/blob/cca1612/src/utils/error-handling.ts#L21)
 
 ___
 
@@ -72,7 +83,7 @@ ___
 
 #### Defined in
 
-[utils/error-handling.ts:16](https://github.com/Tumetsu/kilometrikisa-client/blob/df584c6/src/utils/error-handling.ts#L16)
+[utils/error-handling.ts:16](https://github.com/Tumetsu/kilometrikisa-client/blob/cca1612/src/utils/error-handling.ts#L16)
 
 ___
 
@@ -82,4 +93,4 @@ ___
 
 #### Defined in
 
-[utils/error-handling.ts:15](https://github.com/Tumetsu/kilometrikisa-client/blob/df584c6/src/utils/error-handling.ts#L15)
+[utils/error-handling.ts:15](https://github.com/Tumetsu/kilometrikisa-client/blob/cca1612/src/utils/error-handling.ts#L15)

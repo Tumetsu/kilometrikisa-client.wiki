@@ -5,6 +5,7 @@
 ### Enumerations
 
 - [KilometrikisaErrorCode](../wiki/KilometrikisaErrorCode)
+- [TeamListSortCriteria](../wiki/TeamListSortCriteria)
 - [TeamSeries](../wiki/TeamSeries)
 
 ### Classes
@@ -16,20 +17,42 @@
 
 - [Contest](../wiki/Contest)
 - [LoginCredentials](../wiki/LoginCredentials)
+- [Pagination](../wiki/Pagination)
 - [SessionCredentials](../wiki/SessionCredentials)
+- [Team](../wiki/Team)
 - [TeamMemberDistanceStatistics](../wiki/TeamMemberDistanceStatistics)
 - [TeamMemberTimeStatistics](../wiki/TeamMemberTimeStatistics)
+- [TeamSortOptions](../wiki/TeamSortOptions)
 - [TeamStatistics](../wiki/TeamStatistics)
 
 ### Functions
 
+- [getAllContestUrls](../wiki/Exports#getallcontesturls-1)
 - [getContest](../wiki/Exports#getcontest-1)
 - [getContestByContestSlug](../wiki/Exports#getcontestbycontestslug-1)
 - [getLatestContest](../wiki/Exports#getlatestcontest-1)
 - [getTeamStatistics](../wiki/Exports#getteamstatistics-1)
+- [getTeams](../wiki/Exports#getteams-1)
 - [kilometrikisaSession](../wiki/Exports#kilometrikisasession-1)
 
 ## Functions
+
+### getAllContestUrls
+
+▸ **getAllContestUrls**(): `Promise`<`string`[]\>
+
+Returns all contest urls from the kilometrikisa site navigation menu.
+To fetch the actual data of a single contest, use `getContest`.
+
+#### Returns
+
+`Promise`<`string`[]\>
+
+#### Defined in
+
+[contest/contest.ts:81](https://github.com/Tumetsu/kilometrikisa-client/blob/cca1612/src/contest/contest.ts#L81)
+
+___
 
 ### getContest
 
@@ -49,7 +72,7 @@ Scrape `Contest` data from given contest page.
 
 #### Defined in
 
-[contest/contest.ts:40](https://github.com/Tumetsu/kilometrikisa-client/blob/df584c6/src/contest/contest.ts#L40)
+[contest/contest.ts:41](https://github.com/Tumetsu/kilometrikisa-client/blob/cca1612/src/contest/contest.ts#L41)
 
 ___
 
@@ -71,7 +94,7 @@ An utility to fetch `Contest` with just contest page's slug.
 
 #### Defined in
 
-[contest/contest.ts:31](https://github.com/Tumetsu/kilometrikisa-client/blob/df584c6/src/contest/contest.ts#L31)
+[contest/contest.ts:32](https://github.com/Tumetsu/kilometrikisa-client/blob/cca1612/src/contest/contest.ts#L32)
 
 ___
 
@@ -87,7 +110,7 @@ Fetch latest `Contest` in Kilometrikisa.
 
 #### Defined in
 
-[contest/contest.ts:63](https://github.com/Tumetsu/kilometrikisa-client/blob/df584c6/src/contest/contest.ts#L63)
+[contest/contest.ts:64](https://github.com/Tumetsu/kilometrikisa-client/blob/cca1612/src/contest/contest.ts#L64)
 
 ___
 
@@ -111,7 +134,32 @@ electric bikes.
 
 #### Defined in
 
-[statistics/statistics.ts:16](https://github.com/Tumetsu/kilometrikisa-client/blob/df584c6/src/statistics/statistics.ts#L16)
+[statistics/statistics.ts:20](https://github.com/Tumetsu/kilometrikisa-client/blob/cca1612/src/statistics/statistics.ts#L20)
+
+___
+
+### getTeams
+
+▸ **getTeams**(`contestSlug`, `series?`, `page?`, `sortOptions?`): `Promise`<{ `pagination`: [`Pagination`](../wiki/Pagination) ; `teams`: [`Team`](../wiki/Team)[]  }\>
+
+Get list of teams with their contest results. Supports rudimentary sorting options.
+
+#### Parameters
+
+| Name | Type | Default value | Description |
+| :------ | :------ | :------ | :------ |
+| `contestSlug` | `string` | `undefined` | Slug of the contest. E.g. "kilometrikisa-2021" |
+| `series?` | ``null`` \| [`TeamSeries`](../wiki/TeamSeries) | `undefined` | Contest series. Small, large etc. null value returns all teams regardless of the series. |
+| `page` | `number` | `1` | Page to fetch. Should be >= 1. Defaults to first page. |
+| `sortOptions?` | [`TeamSortOptions`](../wiki/TeamSortOptions) | `undefined` | Which criteria to use for sorting. |
+
+#### Returns
+
+`Promise`<{ `pagination`: [`Pagination`](../wiki/Pagination) ; `teams`: [`Team`](../wiki/Team)[]  }\>
+
+#### Defined in
+
+[statistics/statistics.ts:93](https://github.com/Tumetsu/kilometrikisa-client/blob/cca1612/src/statistics/statistics.ts#L93)
 
 ___
 
@@ -138,4 +186,4 @@ Kilometrikisa login flow as long as your session credentials are still valid.
 
 #### Defined in
 
-[index.ts:28](https://github.com/Tumetsu/kilometrikisa-client/blob/df584c6/src/index.ts#L28)
+[index.ts:35](https://github.com/Tumetsu/kilometrikisa-client/blob/cca1612/src/index.ts#L35)

@@ -7,6 +7,7 @@
 - [distanceByEbike](../wiki/TeamMemberDistanceStatistics#distancebyebike-1)
 - [distanceByRegularBike](../wiki/TeamMemberDistanceStatistics#distancebyregularbike-1)
 - [email](../wiki/TeamMemberDistanceStatistics#email-1)
+- [fullName](../wiki/TeamMemberDistanceStatistics#fullname-1)
 - [name](../wiki/TeamMemberDistanceStatistics#name-1)
 - [placement](../wiki/TeamMemberDistanceStatistics#placement-1)
 - [totalCyclingDays](../wiki/TeamMemberDistanceStatistics#totalcyclingdays-1)
@@ -20,7 +21,7 @@
 
 #### Defined in
 
-[statistics/html-parser/team-member-parser/team-member-parser.ts:14](https://github.com/Tumetsu/kilometrikisa-client/blob/df584c6/src/statistics/html-parser/team-member-parser/team-member-parser.ts#L14)
+[statistics/html-parser/team-member-parser/team-member-parser.ts:19](https://github.com/Tumetsu/kilometrikisa-client/blob/cca1612/src/statistics/html-parser/team-member-parser/team-member-parser.ts#L19)
 
 ___
 
@@ -30,7 +31,7 @@ ___
 
 #### Defined in
 
-[statistics/html-parser/team-member-parser/team-member-parser.ts:13](https://github.com/Tumetsu/kilometrikisa-client/blob/df584c6/src/statistics/html-parser/team-member-parser/team-member-parser.ts#L13)
+[statistics/html-parser/team-member-parser/team-member-parser.ts:18](https://github.com/Tumetsu/kilometrikisa-client/blob/cca1612/src/statistics/html-parser/team-member-parser/team-member-parser.ts#L18)
 
 ___
 
@@ -42,7 +43,19 @@ Present only if the scraping user account is the captain of the team.
 
 #### Defined in
 
-[statistics/html-parser/team-member-parser/team-member-parser.ts:11](https://github.com/Tumetsu/kilometrikisa-client/blob/df584c6/src/statistics/html-parser/team-member-parser/team-member-parser.ts#L11)
+[statistics/html-parser/team-member-parser/team-member-parser.ts:16](https://github.com/Tumetsu/kilometrikisa-client/blob/cca1612/src/statistics/html-parser/team-member-parser/team-member-parser.ts#L16)
+
+___
+
+### fullName
+
+• `Optional` **fullName**: `string`
+
+Present only if the scraping user account is the captain of the team.
+
+#### Defined in
+
+[statistics/html-parser/team-member-parser/team-member-parser.ts:12](https://github.com/Tumetsu/kilometrikisa-client/blob/cca1612/src/statistics/html-parser/team-member-parser/team-member-parser.ts#L12)
 
 ___
 
@@ -52,7 +65,7 @@ ___
 
 #### Defined in
 
-[statistics/html-parser/team-member-parser/team-member-parser.ts:7](https://github.com/Tumetsu/kilometrikisa-client/blob/df584c6/src/statistics/html-parser/team-member-parser/team-member-parser.ts#L7)
+[statistics/html-parser/team-member-parser/team-member-parser.ts:8](https://github.com/Tumetsu/kilometrikisa-client/blob/cca1612/src/statistics/html-parser/team-member-parser/team-member-parser.ts#L8)
 
 ___
 
@@ -62,7 +75,7 @@ ___
 
 #### Defined in
 
-[statistics/html-parser/team-member-parser/team-member-parser.ts:6](https://github.com/Tumetsu/kilometrikisa-client/blob/df584c6/src/statistics/html-parser/team-member-parser/team-member-parser.ts#L6)
+[statistics/html-parser/team-member-parser/team-member-parser.ts:7](https://github.com/Tumetsu/kilometrikisa-client/blob/cca1612/src/statistics/html-parser/team-member-parser/team-member-parser.ts#L7)
 
 ___
 
@@ -72,7 +85,7 @@ ___
 
 #### Defined in
 
-[statistics/html-parser/team-member-parser/team-member-parser.ts:15](https://github.com/Tumetsu/kilometrikisa-client/blob/df584c6/src/statistics/html-parser/team-member-parser/team-member-parser.ts#L15)
+[statistics/html-parser/team-member-parser/team-member-parser.ts:20](https://github.com/Tumetsu/kilometrikisa-client/blob/cca1612/src/statistics/html-parser/team-member-parser/team-member-parser.ts#L20)
 
 ___
 
@@ -82,4 +95,4 @@ ___
 
 #### Defined in
 
-[statistics/html-parser/team-member-parser/team-member-parser.ts:12](https://github.com/Tumetsu/kilometrikisa-client/blob/df584c6/src/statistics/html-parser/team-member-parser/team-member-parser.ts#L12)
+[statistics/html-parser/team-member-parser/team-member-parser.ts:17](https://github.com/Tumetsu/kilometrikisa-client/blob/cca1612/src/statistics/html-parser/team-member-parser/team-member-parser.ts#L17)
