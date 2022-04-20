@@ -23,7 +23,7 @@
 
 #### Defined in
 
-[statistics/html-parser/team-list-parser/team-list-parser.ts:7](https://github.com/Tumetsu/kilometrikisa-client/blob/cca1612/src/statistics/html-parser/team-list-parser/team-list-parser.ts#L7)
+[statistics/html-parser/team-list-parser/team-list-parser.ts:7](https://github.com/Tumetsu/kilometrikisa-client/blob/529cd4d/src/statistics/html-parser/team-list-parser/team-list-parser.ts#L7)
 
 ___
 
@@ -33,7 +33,7 @@ ___
 
 #### Defined in
 
-[statistics/html-parser/team-list-parser/team-list-parser.ts:8](https://github.com/Tumetsu/kilometrikisa-client/blob/cca1612/src/statistics/html-parser/team-list-parser/team-list-parser.ts#L8)
+[statistics/html-parser/team-list-parser/team-list-parser.ts:8](https://github.com/Tumetsu/kilometrikisa-client/blob/529cd4d/src/statistics/html-parser/team-list-parser/team-list-parser.ts#L8)
 
 ___
 
@@ -43,7 +43,7 @@ ___
 
 #### Defined in
 
-[statistics/html-parser/team-list-parser/team-list-parser.ts:9](https://github.com/Tumetsu/kilometrikisa-client/blob/cca1612/src/statistics/html-parser/team-list-parser/team-list-parser.ts#L9)
+[statistics/html-parser/team-list-parser/team-list-parser.ts:9](https://github.com/Tumetsu/kilometrikisa-client/blob/529cd4d/src/statistics/html-parser/team-list-parser/team-list-parser.ts#L9)
 
 ___
 
@@ -53,7 +53,7 @@ ___
 
 #### Defined in
 
-[statistics/html-parser/team-list-parser/team-list-parser.ts:10](https://github.com/Tumetsu/kilometrikisa-client/blob/cca1612/src/statistics/html-parser/team-list-parser/team-list-parser.ts#L10)
+[statistics/html-parser/team-list-parser/team-list-parser.ts:10](https://github.com/Tumetsu/kilometrikisa-client/blob/529cd4d/src/statistics/html-parser/team-list-parser/team-list-parser.ts#L10)
 
 ___
 
@@ -63,7 +63,7 @@ ___
 
 #### Defined in
 
-[statistics/html-parser/team-list-parser/team-list-parser.ts:11](https://github.com/Tumetsu/kilometrikisa-client/blob/cca1612/src/statistics/html-parser/team-list-parser/team-list-parser.ts#L11)
+[statistics/html-parser/team-list-parser/team-list-parser.ts:11](https://github.com/Tumetsu/kilometrikisa-client/blob/529cd4d/src/statistics/html-parser/team-list-parser/team-list-parser.ts#L11)
 
 ___
 
@@ -73,7 +73,7 @@ ___
 
 #### Defined in
 
-[statistics/html-parser/team-list-parser/team-list-parser.ts:12](https://github.com/Tumetsu/kilometrikisa-client/blob/cca1612/src/statistics/html-parser/team-list-parser/team-list-parser.ts#L12)
+[statistics/html-parser/team-list-parser/team-list-parser.ts:12](https://github.com/Tumetsu/kilometrikisa-client/blob/529cd4d/src/statistics/html-parser/team-list-parser/team-list-parser.ts#L12)
 
 ___
 
@@ -83,7 +83,7 @@ ___
 
 #### Defined in
 
-[statistics/html-parser/team-list-parser/team-list-parser.ts:13](https://github.com/Tumetsu/kilometrikisa-client/blob/cca1612/src/statistics/html-parser/team-list-parser/team-list-parser.ts#L13)
+[statistics/html-parser/team-list-parser/team-list-parser.ts:13](https://github.com/Tumetsu/kilometrikisa-client/blob/529cd4d/src/statistics/html-parser/team-list-parser/team-list-parser.ts#L13)
 
 ___
 
@@ -93,7 +93,7 @@ ___
 
 #### Defined in
 
-[statistics/html-parser/team-list-parser/team-list-parser.ts:15](https://github.com/Tumetsu/kilometrikisa-client/blob/cca1612/src/statistics/html-parser/team-list-parser/team-list-parser.ts#L15)
+[statistics/html-parser/team-list-parser/team-list-parser.ts:15](https://github.com/Tumetsu/kilometrikisa-client/blob/529cd4d/src/statistics/html-parser/team-list-parser/team-list-parser.ts#L15)
 
 ___
 
@@ -103,7 +103,7 @@ ___
 
 #### Defined in
 
-[statistics/html-parser/team-list-parser/team-list-parser.ts:14](https://github.com/Tumetsu/kilometrikisa-client/blob/cca1612/src/statistics/html-parser/team-list-parser/team-list-parser.ts#L14)
+[statistics/html-parser/team-list-parser/team-list-parser.ts:14](https://github.com/Tumetsu/kilometrikisa-client/blob/529cd4d/src/statistics/html-parser/team-list-parser/team-list-parser.ts#L14)
 
 ___
 
@@ -113,4 +113,4 @@ ___
 
 #### Defined in
 
-[statistics/html-parser/team-list-parser/team-list-parser.ts:16](https://github.com/Tumetsu/kilometrikisa-client/blob/cca1612/src/statistics/html-parser/team-list-parser/team-list-parser.ts#L16)
+[statistics/html-parser/team-list-parser/team-list-parser.ts:16](https://github.com/Tumetsu/kilometrikisa-client/blob/529cd4d/src/statistics/html-parser/team-list-parser/team-list-parser.ts#L16)
