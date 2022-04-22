@@ -22,7 +22,7 @@ Id which identifies contests in API calls.
 
 #### Defined in
 
-[contest/contest.ts:11](https://github.com/Tumetsu/kilometrikisa-client/blob/fa77ef0/src/contest/contest.ts#L11)
+[contest/contest.ts:11](https://github.com/Tumetsu/kilometrikisa-client/blob/aa3196b/src/contest/contest.ts#L11)
 
 ___
 
@@ -32,7 +32,7 @@ ___
 
 #### Defined in
 
-[contest/contest.ts:14](https://github.com/Tumetsu/kilometrikisa-client/blob/fa77ef0/src/contest/contest.ts#L14)
+[contest/contest.ts:14](https://github.com/Tumetsu/kilometrikisa-client/blob/aa3196b/src/contest/contest.ts#L14)
 
 ___
 
@@ -45,7 +45,7 @@ possible to submit entries to Kilometrikisa contest log few days after it has of
 
 #### Defined in
 
-[contest/contest.ts:24](https://github.com/Tumetsu/kilometrikisa-client/blob/fa77ef0/src/contest/contest.ts#L24)
+[contest/contest.ts:24](https://github.com/Tumetsu/kilometrikisa-client/blob/aa3196b/src/contest/contest.ts#L24)
 
 ___
 
@@ -55,7 +55,7 @@ ___
 
 #### Defined in
 
-[contest/contest.ts:12](https://github.com/Tumetsu/kilometrikisa-client/blob/fa77ef0/src/contest/contest.ts#L12)
+[contest/contest.ts:12](https://github.com/Tumetsu/kilometrikisa-client/blob/aa3196b/src/contest/contest.ts#L12)
 
 ___
 
@@ -67,7 +67,7 @@ Last part of the contest url. E.g. `kilometrikisa-2022`.
 
 #### Defined in
 
-[contest/contest.ts:19](https://github.com/Tumetsu/kilometrikisa-client/blob/fa77ef0/src/contest/contest.ts#L19)
+[contest/contest.ts:19](https://github.com/Tumetsu/kilometrikisa-client/blob/aa3196b/src/contest/contest.ts#L19)
 
 ___
 
@@ -77,7 +77,7 @@ ___
 
 #### Defined in
 
-[contest/contest.ts:13](https://github.com/Tumetsu/kilometrikisa-client/blob/fa77ef0/src/contest/contest.ts#L13)
+[contest/contest.ts:13](https://github.com/Tumetsu/kilometrikisa-client/blob/aa3196b/src/contest/contest.ts#L13)
 
 ___
 
@@ -87,4 +87,4 @@ ___
 
 #### Defined in
 
-[contest/contest.ts:15](https://github.com/Tumetsu/kilometrikisa-client/blob/fa77ef0/src/contest/contest.ts#L15)
+[contest/contest.ts:15](https://github.com/Tumetsu/kilometrikisa-client/blob/aa3196b/src/contest/contest.ts#L15)

@@ -22,7 +22,7 @@ See `TeamSortOptions`
 
 #### Defined in
 
-[statistics/statistics.ts:64](https://github.com/Tumetsu/kilometrikisa-client/blob/fa77ef0/src/statistics/statistics.ts#L64)
+[statistics/statistics.ts:64](https://github.com/Tumetsu/kilometrikisa-client/blob/aa3196b/src/statistics/statistics.ts#L64)
 
 ___
 
@@ -32,7 +32,7 @@ ___
 
 #### Defined in
 
-[statistics/statistics.ts:67](https://github.com/Tumetsu/kilometrikisa-client/blob/fa77ef0/src/statistics/statistics.ts#L67)
+[statistics/statistics.ts:67](https://github.com/Tumetsu/kilometrikisa-client/blob/aa3196b/src/statistics/statistics.ts#L67)
 
 ___
 
@@ -42,7 +42,7 @@ ___
 
 #### Defined in
 
-[statistics/statistics.ts:63](https://github.com/Tumetsu/kilometrikisa-client/blob/fa77ef0/src/statistics/statistics.ts#L63)
+[statistics/statistics.ts:63](https://github.com/Tumetsu/kilometrikisa-client/blob/aa3196b/src/statistics/statistics.ts#L63)
 
 ___
 
@@ -52,7 +52,7 @@ ___
 
 #### Defined in
 
-[statistics/statistics.ts:62](https://github.com/Tumetsu/kilometrikisa-client/blob/fa77ef0/src/statistics/statistics.ts#L62)
+[statistics/statistics.ts:62](https://github.com/Tumetsu/kilometrikisa-client/blob/aa3196b/src/statistics/statistics.ts#L62)
 
 ___
 
@@ -62,7 +62,7 @@ ___
 
 #### Defined in
 
-[statistics/statistics.ts:66](https://github.com/Tumetsu/kilometrikisa-client/blob/fa77ef0/src/statistics/statistics.ts#L66)
+[statistics/statistics.ts:66](https://github.com/Tumetsu/kilometrikisa-client/blob/aa3196b/src/statistics/statistics.ts#L66)
 
 ___
 
@@ -72,4 +72,4 @@ ___
 
 #### Defined in
 
-[statistics/statistics.ts:65](https://github.com/Tumetsu/kilometrikisa-client/blob/fa77ef0/src/statistics/statistics.ts#L65)
+[statistics/statistics.ts:65](https://github.com/Tumetsu/kilometrikisa-client/blob/aa3196b/src/statistics/statistics.ts#L65)
