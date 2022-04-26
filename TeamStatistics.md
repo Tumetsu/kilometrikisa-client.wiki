@@ -21,7 +21,7 @@
 
 #### Defined in
 
-[statistics/html-parser/team-parser/team-parser.ts:22](https://github.com/Tumetsu/kilometrikisa-client/blob/58f6e28/src/statistics/html-parser/team-parser/team-parser.ts#L22)
+[statistics/html-parser/team-parser/team-parser.ts:22](https://github.com/Tumetsu/kilometrikisa-client/blob/bcafafc/src/statistics/html-parser/team-parser/team-parser.ts#L22)
 
 ___
 
@@ -31,7 +31,7 @@ ___
 
 #### Defined in
 
-[statistics/html-parser/team-parser/team-parser.ts:20](https://github.com/Tumetsu/kilometrikisa-client/blob/58f6e28/src/statistics/html-parser/team-parser/team-parser.ts#L20)
+[statistics/html-parser/team-parser/team-parser.ts:20](https://github.com/Tumetsu/kilometrikisa-client/blob/bcafafc/src/statistics/html-parser/team-parser/team-parser.ts#L20)
 
 ___
 
@@ -41,7 +41,7 @@ ___
 
 #### Defined in
 
-[statistics/html-parser/team-parser/team-parser.ts:25](https://github.com/Tumetsu/kilometrikisa-client/blob/58f6e28/src/statistics/html-parser/team-parser/team-parser.ts#L25)
+[statistics/html-parser/team-parser/team-parser.ts:25](https://github.com/Tumetsu/kilometrikisa-client/blob/bcafafc/src/statistics/html-parser/team-parser/team-parser.ts#L25)
 
 ___
 
@@ -51,7 +51,7 @@ ___
 
 #### Defined in
 
-[statistics/html-parser/team-parser/team-parser.ts:24](https://github.com/Tumetsu/kilometrikisa-client/blob/58f6e28/src/statistics/html-parser/team-parser/team-parser.ts#L24)
+[statistics/html-parser/team-parser/team-parser.ts:24](https://github.com/Tumetsu/kilometrikisa-client/blob/bcafafc/src/statistics/html-parser/team-parser/team-parser.ts#L24)
 
 ___
 
@@ -61,7 +61,7 @@ ___
 
 #### Defined in
 
-[statistics/html-parser/team-parser/team-parser.ts:18](https://github.com/Tumetsu/kilometrikisa-client/blob/58f6e28/src/statistics/html-parser/team-parser/team-parser.ts#L18)
+[statistics/html-parser/team-parser/team-parser.ts:18](https://github.com/Tumetsu/kilometrikisa-client/blob/bcafafc/src/statistics/html-parser/team-parser/team-parser.ts#L18)
 
 ___
 
@@ -71,7 +71,7 @@ ___
 
 #### Defined in
 
-[statistics/html-parser/team-parser/team-parser.ts:19](https://github.com/Tumetsu/kilometrikisa-client/blob/58f6e28/src/statistics/html-parser/team-parser/team-parser.ts#L19)
+[statistics/html-parser/team-parser/team-parser.ts:19](https://github.com/Tumetsu/kilometrikisa-client/blob/bcafafc/src/statistics/html-parser/team-parser/team-parser.ts#L19)
 
 ___
 
@@ -81,7 +81,7 @@ ___
 
 #### Defined in
 
-[statistics/html-parser/team-parser/team-parser.ts:23](https://github.com/Tumetsu/kilometrikisa-client/blob/58f6e28/src/statistics/html-parser/team-parser/team-parser.ts#L23)
+[statistics/html-parser/team-parser/team-parser.ts:23](https://github.com/Tumetsu/kilometrikisa-client/blob/bcafafc/src/statistics/html-parser/team-parser/team-parser.ts#L23)
 
 ___
 
@@ -91,4 +91,4 @@ ___
 
 #### Defined in
 
-[statistics/html-parser/team-parser/team-parser.ts:21](https://github.com/Tumetsu/kilometrikisa-client/blob/58f6e28/src/statistics/html-parser/team-parser/team-parser.ts#L21)
+[statistics/html-parser/team-parser/team-parser.ts:21](https://github.com/Tumetsu/kilometrikisa-client/blob/bcafafc/src/statistics/html-parser/team-parser/team-parser.ts#L21)
