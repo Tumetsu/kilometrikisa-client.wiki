@@ -15,7 +15,7 @@
 
 #### Defined in
 
-[auth/auth.ts:17](https://github.com/Tumetsu/kilometrikisa-client/blob/aa3196b/src/auth/auth.ts#L17)
+[auth/auth.ts:18](https://github.com/Tumetsu/kilometrikisa-client/blob/58f6e28/src/auth/auth.ts#L18)
 
 ___
 
@@ -25,4 +25,4 @@ ___
 
 #### Defined in
 
-[auth/auth.ts:16](https://github.com/Tumetsu/kilometrikisa-client/blob/aa3196b/src/auth/auth.ts#L16)
+[auth/auth.ts:17](https://github.com/Tumetsu/kilometrikisa-client/blob/58f6e28/src/auth/auth.ts#L17)

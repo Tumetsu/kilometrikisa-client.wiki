@@ -36,7 +36,7 @@ Kilometrikisa site.
 
 #### Defined in
 
-[KilometrikisaSession.ts:14](https://github.com/Tumetsu/kilometrikisa-client/blob/aa3196b/src/KilometrikisaSession.ts#L14)
+[KilometrikisaSession.ts:14](https://github.com/Tumetsu/kilometrikisa-client/blob/58f6e28/src/KilometrikisaSession.ts#L14)
 
 ## Accessors
 
@@ -52,7 +52,7 @@ Valid session credentials for later use or persisting to database.
 
 #### Defined in
 
-[KilometrikisaSession.ts:87](https://github.com/Tumetsu/kilometrikisa-client/blob/aa3196b/src/KilometrikisaSession.ts#L87)
+[KilometrikisaSession.ts:87](https://github.com/Tumetsu/kilometrikisa-client/blob/58f6e28/src/KilometrikisaSession.ts#L87)
 
 ## Methods
 
@@ -75,7 +75,7 @@ Fetch statistics of team members belonging to some kilometrikisa team.
 
 #### Defined in
 
-[KilometrikisaSession.ts:21](https://github.com/Tumetsu/kilometrikisa-client/blob/aa3196b/src/KilometrikisaSession.ts#L21)
+[KilometrikisaSession.ts:21](https://github.com/Tumetsu/kilometrikisa-client/blob/58f6e28/src/KilometrikisaSession.ts#L21)
 
 ___
 
@@ -101,7 +101,7 @@ TODO: Investigate this issue again when the next contest starts.
 
 #### Defined in
 
-[KilometrikisaSession.ts:34](https://github.com/Tumetsu/kilometrikisa-client/blob/aa3196b/src/KilometrikisaSession.ts#L34)
+[KilometrikisaSession.ts:34](https://github.com/Tumetsu/kilometrikisa-client/blob/58f6e28/src/KilometrikisaSession.ts#L34)
 
 ___
 
@@ -117,7 +117,7 @@ Check if the given token and session id are still valid.
 
 #### Defined in
 
-[KilometrikisaSession.ts:72](https://github.com/Tumetsu/kilometrikisa-client/blob/aa3196b/src/KilometrikisaSession.ts#L72)
+[KilometrikisaSession.ts:72](https://github.com/Tumetsu/kilometrikisa-client/blob/58f6e28/src/KilometrikisaSession.ts#L72)
 
 ___
 
@@ -134,7 +134,7 @@ require new login with username and password.
 
 #### Defined in
 
-[KilometrikisaSession.ts:80](https://github.com/Tumetsu/kilometrikisa-client/blob/aa3196b/src/KilometrikisaSession.ts#L80)
+[KilometrikisaSession.ts:80](https://github.com/Tumetsu/kilometrikisa-client/blob/58f6e28/src/KilometrikisaSession.ts#L80)
 
 ___
 
@@ -159,7 +159,7 @@ Update distance of a single date to the Kilometrikisa.
 
 #### Defined in
 
-[KilometrikisaSession.ts:46](https://github.com/Tumetsu/kilometrikisa-client/blob/aa3196b/src/KilometrikisaSession.ts#L46)
+[KilometrikisaSession.ts:46](https://github.com/Tumetsu/kilometrikisa-client/blob/58f6e28/src/KilometrikisaSession.ts#L46)
 
 ___
 
@@ -185,4 +185,4 @@ Update minutes and hours of a single date to the Kilometrikisa.
 
 #### Defined in
 
-[KilometrikisaSession.ts:59](https://github.com/Tumetsu/kilometrikisa-client/blob/aa3196b/src/KilometrikisaSession.ts#L59)
+[KilometrikisaSession.ts:59](https://github.com/Tumetsu/kilometrikisa-client/blob/58f6e28/src/KilometrikisaSession.ts#L59)

@@ -20,7 +20,7 @@ Sorting criteria used when teams are requested.
 
 #### Defined in
 
-[statistics/statistics.ts:78](https://github.com/Tumetsu/kilometrikisa-client/blob/aa3196b/src/statistics/statistics.ts#L78)
+[statistics/statistics.ts:78](https://github.com/Tumetsu/kilometrikisa-client/blob/58f6e28/src/statistics/statistics.ts#L78)
 
 ___
 
@@ -32,4 +32,4 @@ Order of the results when sorting is requested.
 
 #### Defined in
 
-[statistics/statistics.ts:82](https://github.com/Tumetsu/kilometrikisa-client/blob/aa3196b/src/statistics/statistics.ts#L82)
+[statistics/statistics.ts:82](https://github.com/Tumetsu/kilometrikisa-client/blob/58f6e28/src/statistics/statistics.ts#L82)
