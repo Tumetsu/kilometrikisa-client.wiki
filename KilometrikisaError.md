@@ -37,7 +37,7 @@ Error.constructor
 
 #### Defined in
 
-[utils/error-handling.ts:5](https://github.com/Tumetsu/kilometrikisa-client/blob/d4de2b2/src/utils/error-handling.ts#L5)
+[utils/error-handling.ts:5](https://github.com/Tumetsu/kilometrikisa-client/blob/86a8771/src/utils/error-handling.ts#L5)
 
 ## Properties
 

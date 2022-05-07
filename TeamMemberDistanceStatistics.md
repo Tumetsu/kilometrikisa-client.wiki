@@ -21,7 +21,7 @@
 
 #### Defined in
 
-[statistics/html-parser/team-member-parser/team-member-parser.ts:19](https://github.com/Tumetsu/kilometrikisa-client/blob/d4de2b2/src/statistics/html-parser/team-member-parser/team-member-parser.ts#L19)
+[statistics/html-parser/team-member-parser/team-member-parser.ts:19](https://github.com/Tumetsu/kilometrikisa-client/blob/86a8771/src/statistics/html-parser/team-member-parser/team-member-parser.ts#L19)
 
 ___
 
@@ -31,7 +31,7 @@ ___
 
 #### Defined in
 
-[statistics/html-parser/team-member-parser/team-member-parser.ts:18](https://github.com/Tumetsu/kilometrikisa-client/blob/d4de2b2/src/statistics/html-parser/team-member-parser/team-member-parser.ts#L18)
+[statistics/html-parser/team-member-parser/team-member-parser.ts:18](https://github.com/Tumetsu/kilometrikisa-client/blob/86a8771/src/statistics/html-parser/team-member-parser/team-member-parser.ts#L18)
 
 ___
 
@@ -43,7 +43,7 @@ Present only if the scraping user account is the captain of the team.
 
 #### Defined in
 
-[statistics/html-parser/team-member-parser/team-member-parser.ts:16](https://github.com/Tumetsu/kilometrikisa-client/blob/d4de2b2/src/statistics/html-parser/team-member-parser/team-member-parser.ts#L16)
+[statistics/html-parser/team-member-parser/team-member-parser.ts:16](https://github.com/Tumetsu/kilometrikisa-client/blob/86a8771/src/statistics/html-parser/team-member-parser/team-member-parser.ts#L16)
 
 ___
 
@@ -55,7 +55,7 @@ Present only if the scraping user account is the captain of the team.
 
 #### Defined in
 
-[statistics/html-parser/team-member-parser/team-member-parser.ts:12](https://github.com/Tumetsu/kilometrikisa-client/blob/d4de2b2/src/statistics/html-parser/team-member-parser/team-member-parser.ts#L12)
+[statistics/html-parser/team-member-parser/team-member-parser.ts:12](https://github.com/Tumetsu/kilometrikisa-client/blob/86a8771/src/statistics/html-parser/team-member-parser/team-member-parser.ts#L12)
 
 ___
 
@@ -65,7 +65,7 @@ ___
 
 #### Defined in
 
-[statistics/html-parser/team-member-parser/team-member-parser.ts:8](https://github.com/Tumetsu/kilometrikisa-client/blob/d4de2b2/src/statistics/html-parser/team-member-parser/team-member-parser.ts#L8)
+[statistics/html-parser/team-member-parser/team-member-parser.ts:8](https://github.com/Tumetsu/kilometrikisa-client/blob/86a8771/src/statistics/html-parser/team-member-parser/team-member-parser.ts#L8)
 
 ___
 
@@ -75,7 +75,7 @@ ___
 
 #### Defined in
 
-[statistics/html-parser/team-member-parser/team-member-parser.ts:7](https://github.com/Tumetsu/kilometrikisa-client/blob/d4de2b2/src/statistics/html-parser/team-member-parser/team-member-parser.ts#L7)
+[statistics/html-parser/team-member-parser/team-member-parser.ts:7](https://github.com/Tumetsu/kilometrikisa-client/blob/86a8771/src/statistics/html-parser/team-member-parser/team-member-parser.ts#L7)
 
 ___
 
@@ -85,7 +85,7 @@ ___
 
 #### Defined in
 
-[statistics/html-parser/team-member-parser/team-member-parser.ts:20](https://github.com/Tumetsu/kilometrikisa-client/blob/d4de2b2/src/statistics/html-parser/team-member-parser/team-member-parser.ts#L20)
+[statistics/html-parser/team-member-parser/team-member-parser.ts:20](https://github.com/Tumetsu/kilometrikisa-client/blob/86a8771/src/statistics/html-parser/team-member-parser/team-member-parser.ts#L20)
 
 ___
 
@@ -95,4 +95,4 @@ ___
 
 #### Defined in
 
-[statistics/html-parser/team-member-parser/team-member-parser.ts:17](https://github.com/Tumetsu/kilometrikisa-client/blob/d4de2b2/src/statistics/html-parser/team-member-parser/team-member-parser.ts#L17)
+[statistics/html-parser/team-member-parser/team-member-parser.ts:17](https://github.com/Tumetsu/kilometrikisa-client/blob/86a8771/src/statistics/html-parser/team-member-parser/team-member-parser.ts#L17)

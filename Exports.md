@@ -50,7 +50,7 @@ To fetch the actual data of a single contest, use `getContest`.
 
 #### Defined in
 
-[contest/contest.ts:81](https://github.com/Tumetsu/kilometrikisa-client/blob/d4de2b2/src/contest/contest.ts#L81)
+[contest/contest.ts:81](https://github.com/Tumetsu/kilometrikisa-client/blob/86a8771/src/contest/contest.ts#L81)
 
 ___
 
@@ -72,7 +72,7 @@ Scrape `Contest` data from given contest page.
 
 #### Defined in
 
-[contest/contest.ts:41](https://github.com/Tumetsu/kilometrikisa-client/blob/d4de2b2/src/contest/contest.ts#L41)
+[contest/contest.ts:41](https://github.com/Tumetsu/kilometrikisa-client/blob/86a8771/src/contest/contest.ts#L41)
 
 ___
 
@@ -94,7 +94,7 @@ An utility to fetch `Contest` with just contest page's slug.
 
 #### Defined in
 
-[contest/contest.ts:32](https://github.com/Tumetsu/kilometrikisa-client/blob/d4de2b2/src/contest/contest.ts#L32)
+[contest/contest.ts:32](https://github.com/Tumetsu/kilometrikisa-client/blob/86a8771/src/contest/contest.ts#L32)
 
 ___
 
@@ -110,7 +110,7 @@ Fetch latest `Contest` in Kilometrikisa.
 
 #### Defined in
 
-[contest/contest.ts:64](https://github.com/Tumetsu/kilometrikisa-client/blob/d4de2b2/src/contest/contest.ts#L64)
+[contest/contest.ts:64](https://github.com/Tumetsu/kilometrikisa-client/blob/86a8771/src/contest/contest.ts#L64)
 
 ___
 
@@ -134,7 +134,7 @@ electric bikes.
 
 #### Defined in
 
-[statistics/statistics.ts:20](https://github.com/Tumetsu/kilometrikisa-client/blob/d4de2b2/src/statistics/statistics.ts#L20)
+[statistics/statistics.ts:20](https://github.com/Tumetsu/kilometrikisa-client/blob/86a8771/src/statistics/statistics.ts#L20)
 
 ___
 
@@ -159,7 +159,7 @@ Get list of teams with their contest results. Supports rudimentary sorting optio
 
 #### Defined in
 
-[statistics/statistics.ts:93](https://github.com/Tumetsu/kilometrikisa-client/blob/d4de2b2/src/statistics/statistics.ts#L93)
+[statistics/statistics.ts:93](https://github.com/Tumetsu/kilometrikisa-client/blob/86a8771/src/statistics/statistics.ts#L93)
 
 ___
 
@@ -186,4 +186,4 @@ Kilometrikisa login flow as long as your session credentials are still valid.
 
 #### Defined in
 
-[index.ts:35](https://github.com/Tumetsu/kilometrikisa-client/blob/d4de2b2/src/index.ts#L35)
+[index.ts:35](https://github.com/Tumetsu/kilometrikisa-client/blob/86a8771/src/index.ts#L35)
